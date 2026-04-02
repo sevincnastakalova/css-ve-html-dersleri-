@@ -1,0 +1,9 @@
+.metn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 0;
+    text-align: left;
+    background-color: rgb(33, 32, 32);
+    color: white;
+    word-spacing: 20px;
+}
